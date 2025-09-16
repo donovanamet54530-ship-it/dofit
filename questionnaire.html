@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dofit - Questionnaire</title>
+  <link rel="stylesheet" href="style-dofit.css">
+</head>
+<body>
+  <header>
+    <h1>Dofit - Par Donovan</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+        <li><a href="programmes.html">Programmes</a></li>
+        <li><a href="nutrition.html">Nutrition</a></li>
+        <li><a href="questionnaire.html">Questionnaire</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sites-web.html">Sites Web</a></li>
+        <li><a href="anticopyright.html">Anti-copyright</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Questionnaire personnalisé</h2>
+      <p>Remplis ce formulaire pour que je puisse te proposer un programme et une nutrition adaptés à ton objectif, ton niveau et ton rythme de vie.</p>
+	  <hr>
+
+      <form action="mailto:dofitwebdev@gmail.com" method="post" enctype="text/plain">
+        <label for="nom">Nom :</label>
+        <input type="text" id="nom" name="Nom" required>
+		<br>
+        <label for="email">Adresse email :</label>
+        <input type="email" id="email" name="Email" required>
+		<br>
+        <label for="objectif">Ton objectif :</label>
+        <select id="objectif" name="Objectif">
+          <option value="prise">Prise de masse</option>
+          <option value="seche">Sèche</option>
+          <option value="maintien">Maintien / remise en forme</option>
+        </select>
+		<br>
+
+        <label for="experience">Ton niveau :</label>
+        <select id="experience" name="Niveau">
+          <option value="debutant">Débutant</option>
+          <option value="intermediaire">Intermédiaire</option>
+          <option value="avance">Avancé</option>
+        </select>
+		<br>
+
+        <label for="frequence">Combien de fois peux-tu t'entraîner par semaine ?</label>
+        <input type="text" id="frequence" name="Fréquence">
+		<br>
+
+        <label for="infos">Autres informations utiles :</label>
+		<br>
+        <textarea id="infos" name="Informations" rows="6" cols="80"></textarea>
+		<br>
+
+        <button type="submit" class="cta">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Dofit Web & Fitness - Tous droits réservés</p>
+  </footer>
+</body>
+</html>
